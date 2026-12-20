@@ -1,10 +1,10 @@
 #include<iostream>
 using namespace std;
 int main(){
-    int l,b,h,v;
-    cout<<"Enter the length, breadth and height: "<<endl;
-    cin>>l>>b>>h;
-    v=l*b*h;
+    float r,h,v;
+    cout<<"Enter the radius and height: "<<endl;
+    cin>>r>>h;
+    v=3.14*r*r*h;
     cout<<"The volume of the cylinder is "<<v<<endl;
     return 0;
 }
